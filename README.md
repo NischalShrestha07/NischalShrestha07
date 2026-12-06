@@ -1,7 +1,7 @@
 # 👋 Hey, I'm Narayan Shrestha
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=2EE6FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Computer+Engineer+%7C+Backend+Developer;Building+APIs+%26+Real-World+Applications;Laravel+%7C+PHP+%7C+Database+Systems;Learning%2C+Building+%26+Figuring+Things+Out" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;duration=2800&amp;pause=900&amp;color=2EE6FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Backend+Engineer+%7C+Laravel+%26+PHP;Building+practical+business+software;APIs%2C+integrations+%26+multi-tenant+systems;TALL+stack+%7C+Laravel+%2B+Livewire+%2B+Alpine+%2B+Tailwind" alt="Backend engineering, Laravel, and TALL stack introduction" />
 </p>
 
 <p align="center">
@@ -40,19 +40,25 @@ I'm also continuously exploring new technologies, improving my engineering funda
 **Languages & Backend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,python,js" alt="Languages and backend technologies" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,python,js" alt="PHP, Laravel, Python, and JavaScript" />
+</p>
+
+**TALL Stack**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=tailwind,alpinejs,livewire,laravel" alt="Tailwind CSS, Alpine.js, Livewire, and Laravel" />
 </p>
 
 **Frontend & Styling**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,blade" alt="Frontend technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,blade" alt="HTML, CSS, Bootstrap, Tailwind CSS, and Blade" />
 </p>
 
 **Databases & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,git,github,postman,docker,vscode" alt="Databases and developer tools" />
+  <img src="https://skillicons.dev/icons?i=mysql,redis,git,github,postman,vscode" alt="MySQL, Redis, Git, GitHub, Postman, and Visual Studio Code" />
 </p>
 
 ### 🚀 Things I've Built
@@ -74,12 +80,14 @@ I enjoy taking an idea from requirements and database design to a working applic
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=nischalshrestha07&amp;theme=transparent&amp;hide_border=true&amp;ring=2EE6FF&amp;fire=2EE6FF&amp;currStreakLabel=2EE6FF&amp;sideLabels=C9D1D9&amp;dates=8B949E" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img width="80%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nischalshrestha07&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;title_color=2EE6FF&amp;text_color=C9D1D9&amp;langs_count=8" alt="Most used languages" />
+**Core Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,js,python" alt="PHP, JavaScript, and Python" />
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nischalshrestha07&amp;bg_color=070B16&amp;color=2EE6FF&amp;line=2EE6FF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity" />
+  <a href="https://github.com/NischalShrestha07?tab=overview">View my GitHub contribution activity</a>
 </p>
 
 ### 🌱 Currently Exploring
