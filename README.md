@@ -1,10 +1,15 @@
 # 👋 Hey, I'm Narayan Shrestha
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=2EE6FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Computer+Engineer+%7C+Backend+Developer;Building+APIs+%26+Real-World+Applications;Laravel+%7C+PHP+%7C+Database+Systems;Learning%2C+Building+%26+Figuring+Things+Out" alt="Typing introduction" />
+</p>
 
-
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2EE6FF&center=true&vCenter=true&width=650&lines=Computer+Engineer+%7C+Backend+Developer;Building+APIs+%26+Real-World+Applications;Laravel+%7C+PHP+%7C+Database+Systems;Learning%2C+Building+%26+Figuring+Things+Out](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=2EE6FF\&center=true\&vCenter=true\&width=650\&lines=Computer+Engineer+%7C+Backend+Developer;Building+APIs+%26+Real-World+Applications;Laravel+%7C+PHP+%7C+Database+Systems;Learning%2C+Building+%26+Figuring+Things+Out)" alt="Typing introduction" /> \</p>
-
-\<p align="center">   \<a href="[https://github.com/nischalshrestha07](https://github.com/nischalshrestha07)">     \<img src="[https://komarev.com/ghpvc/?username=nischalshrestha07&style=flat-square&color=2EE6FF&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=nischalshrestha07\&style=flat-square\&color=2EE6FF\&label=PROFILE+VIEWS)" alt="Profile views" />   \</a>   \<img src="[https://img.shields.io/badge/Focus-Backend%20Engineering-070B16?style=flat-square&labelColor=070B16&color=2EE6FF](https://img.shields.io/badge/Focus-Backend%20Engineering-070B16?style=flat-square\&labelColor=070B16\&color=2EE6FF)" alt="Focus" /> \</p>
+<p align="center">
+  <a href="https://github.com/nischalshrestha07">
+    <img src="https://komarev.com/ghpvc/?username=nischalshrestha07&amp;style=flat-square&amp;color=2EE6FF&amp;label=PROFILE+VIEWS" alt="Profile views" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Backend%20Engineering-070B16?style=flat-square&amp;labelColor=070B16&amp;color=2EE6FF" alt="Focus: Backend Engineering" />
+</p>
 
 ---
 
@@ -34,21 +39,21 @@ I'm also continuously exploring new technologies, improving my engineering funda
 
 **Languages & Backend**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,python,js](https://skillicons.dev/icons?i=php,laravel,python,js)" alt="Languages and backend technologies" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,python,js" alt="Languages and backend technologies" />
+</p>
 
 **Frontend & Styling**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,blade](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,blade)" alt="Frontend technologies" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,blade" alt="Frontend technologies" />
+</p>
 
 **Databases & Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,redis,git,github,postman,docker,vscode](https://skillicons.dev/icons?i=mysql,postgres,redis,git,github,postman,docker,vscode)" alt="Databases and developer tools" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,git,github,postman,docker,vscode" alt="Databases and developer tools" />
+</p>
 
 ### 🚀 Things I've Built
 
@@ -64,13 +69,18 @@ I enjoy taking an idea from requirements and database design to a working applic
 
 ### 📈 GitHub Journey
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=nischalshrestha07&show_icons=true&theme=transparent&hide_border=true&title_color=2EE6FF&icon_color=2EE6FF&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=nischalshrestha07\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=2EE6FF\&icon_color=2EE6FF\&text_color=C9D1D9\&rank_icon=github)" alt="GitHub statistics" />   \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=nischalshrestha07&theme=transparent&hide_border=true&ring=2EE6FF&fire=2EE6FF&currStreakLabel=2EE6FF&sideLabels=C9D1D9&dates=8B949E](https://github-readme-streak-stats.herokuapp.com/?user=nischalshrestha07\&theme=transparent\&hide_border=true\&ring=2EE6FF\&fire=2EE6FF\&currStreakLabel=2EE6FF\&sideLabels=C9D1D9\&dates=8B949E)" alt="GitHub streak" /> \</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nischalshrestha07&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;title_color=2EE6FF&amp;icon_color=2EE6FF&amp;text_color=C9D1D9&amp;rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=nischalshrestha07&amp;theme=transparent&amp;hide_border=true&amp;ring=2EE6FF&amp;fire=2EE6FF&amp;currStreakLabel=2EE6FF&amp;sideLabels=C9D1D9&amp;dates=8B949E" alt="GitHub streak" />
+</p>
 
-\<p align="center">   \<img width="80%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nischalshrestha07&layout=compact&theme=transparent&hide_border=true&title_color=2EE6FF&text_color=C9D1D9&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=nischalshrestha07\&layout=compact\&theme=transparent\&hide_border=true\&title_color=2EE6FF\&text_color=C9D1D9\&langs_count=8)" alt="Most used languages" /> \</p>
+<p align="center">
+  <img width="80%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nischalshrestha07&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;title_color=2EE6FF&amp;text_color=C9D1D9&amp;langs_count=8" alt="Most used languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=nischalshrestha07&bg_color=070B16&color=2EE6FF&line=2EE6FF&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=nischalshrestha07\&bg_color=070B16\&color=2EE6FF\&line=2EE6FF\&point=FFFFFF\&area=true\&hide_border=true)" alt="GitHub contribution activity" />
-\</p>
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nischalshrestha07&amp;bg_color=070B16&amp;color=2EE6FF&amp;line=2EE6FF&amp;point=FFFFFF&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity" />
+</p>
 
 ### 🌱 Currently Exploring
 
@@ -89,7 +99,18 @@ Still learning. Still building. Still figuring things out.
 
 ### 🤝 Let's Connect
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/narayanshrestha07/](https://www.linkedin.com/in/narayanshrestha07/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://nischalshrestha07.github.io/](https://nischalshrestha07.github.io/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-070B16?style=for-the-badge&logo=googlechrome&logoColor=2EE6FF](https://img.shields.io/badge/Portfolio-Visit-070B16?style=for-the-badge\&logo=googlechrome\&logoColor=2EE6FF)" alt="Portfolio" />   \</a>   \<a href="[https://github.com/nischalshrestha07](https://github.com/nischalshrestha07)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a> \</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/narayanshrestha07/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://nischalshrestha07.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-070B16?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=2EE6FF" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/nischalshrestha07">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-\<p align="center">   \<i>"Just like you, an engineer trying, figuring things out & yapping along the way."\</i> \</p>
-
+<p align="center">
+  <i>"Just like you, an engineer trying, figuring things out &amp; yapping along the way."</i>
+</p>
