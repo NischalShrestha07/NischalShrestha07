@@ -90,13 +90,6 @@ I enjoy taking an idea from requirements and database design to a working applic
   <a href="https://github.com/NischalShrestha07?tab=overview">View my GitHub contribution activity</a>
 </p>
 
-### 🌱 Currently Exploring
-
-- Strengthening software engineering and system design fundamentals.
-- Improving Python and exploring its ecosystem.
-- Understanding how AI can complement traditional software development.
-- Building better, maintainable, and scalable applications.
-
 ### 🌍 Beyond the Code
 
 I believe engineering is as much about understanding problems as it is about writing code.
