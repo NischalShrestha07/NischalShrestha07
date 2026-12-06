@@ -37,28 +37,8 @@ I'm also continuously exploring new technologies, improving my engineering funda
 
 ### 🛠️ Tech Stack
 
-**Languages & Backend**
-
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,python,js" alt="PHP, Laravel, Python, and JavaScript" />
-</p>
-
-**TALL Stack**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=tailwind,alpinejs,livewire,laravel" alt="Tailwind CSS, Alpine.js, Livewire, and Laravel" />
-</p>
-
-**Frontend & Styling**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,blade" alt="HTML, CSS, Bootstrap, Tailwind CSS, and Blade" />
-</p>
-
-**Databases & Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,redis,git,github,postman,vscode" alt="MySQL, Redis, Git, GitHub, Postman, and Visual Studio Code" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,python,js,livewire,alpinejs,tailwind,html,css,bootstrap,blade,mysql,redis,git,github,postman,vscode" alt="PHP, Laravel, Python, JavaScript, Livewire, Alpine.js, Tailwind CSS, HTML, CSS, Bootstrap, Blade, MySQL, Redis, Git, GitHub, Postman, and Visual Studio Code" />
 </p>
 
 ### 🚀 Things I've Built
