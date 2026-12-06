@@ -80,16 +80,6 @@ I enjoy taking an idea from requirements and database design to a working applic
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=nischalshrestha07&amp;theme=transparent&amp;hide_border=true&amp;ring=2EE6FF&amp;fire=2EE6FF&amp;currStreakLabel=2EE6FF&amp;sideLabels=C9D1D9&amp;dates=8B949E" alt="GitHub streak" />
 </p>
 
-**Core Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=php,js,python" alt="PHP, JavaScript, and Python" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/NischalShrestha07?tab=overview">View my GitHub contribution activity</a>
-</p>
-
 ### 🌍 Beyond the Code
 
 I believe engineering is as much about understanding problems as it is about writing code.
